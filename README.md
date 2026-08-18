@@ -1,19 +1,18 @@
 ## QA Engineer | Automation & Functional Testing
 
-Hi there! I'm Alena, a QA Engineer based in Saint Petersburg, Russia, with a background in education consulting and a passion for building reliable software.
+Hi there! I'm Alena, a QA Engineer based in Saint Petersburg, Russia, with a background in education consulting and a keen eye for the things that might go wrong.
 
 **My Focus:**
-- **Automation Testing:** Building and maintaining automated test frameworks with **Selenium & Python**
-- **Process Improvement:** Analyzing and optimizing testing strategies for complex, multi-site e-commerce platforms
-- **Full-Cycle Functional Testing:** Ensuring quality across web (mostly) and mobile (sometimes) interfaces
+- Learning Selenium & Python and applying it to automate my routine tasks (like making test orders), check out my public repos
+- Also learning API & Postman by reverse-engineering API calls (not documented by 3rd-party devs), [check out my Postman collection](https://alena-stavrova-4992134.postman.co/workspace/alena-stavrova's-Workspace~4dfb29ed-362c-4f57-81e9-5a54ca8eda60/overview)  
+- Work with different teams, clarify requirements and find solutions that make everyone happy (okay, at least content)
+- Ensuring quality across web (mostly) and mobile (sometimes) interfaces
 
-**Featured Work:**
-- **🔬 Levenhuk Automation Project:** Practical Selenium/Python framework for daily smoke and regression testing of an international e-commerce platform. [View Repository](https://github.com/Alena-Stavrova/lvh-auto-tests)
-- **📝 My Career Transition Story:** Wrote a popular article on Habr about switching to a QA career (37k+ views). [Read on Habr](https://habr.com/ru/articles/853856/)
+**📝 My Career Transition Story:** Wrote a popular article on Habr about switching to a QA career (37k+ views). [Read on Habr](https://habr.com/ru/articles/853856/)
 
 **Connect & Learn More:**
-- My detailed resume and portfolio will soon be available [here](https://github.com/Alena-Stavrova/qa-cv-portfolio/blob/main/qa-cv-portfolio-file.md).
-- Feel free to reach out via hh.ru or email
+- My detailed resume and portfolio will soon be available [here](https://github.com/Alena-Stavrova/qa-cv-portfolio/blob/main/qa-cv-portfolio-file.md)
+- Feel free to reach out via comments or email
 
 *Only fix what's broken*
 
